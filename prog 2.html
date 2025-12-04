@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Nearest Odd Number</title>
+    <script>
+        function nearestOdd() {
+            let n = parseInt(document.getElementById("num").value);
+            let result;
+            if (n % 2 === 0)
+                result = n - 1;   // nearest odd for even number
+            else
+                result = n;       // already odd
+            document.getElementById("out").innerHTML =
+                "Nearest odd number: " + result;
+        }
+    </script>
+</head>
+<body>
+    <h2>Nearest Odd Number</h2>
+    Enter a number:
+    <input type="number" id="num">
+    <button onclick="nearestOdd()">Find</button>
+    <p id="out"></p>
+</body>
+</html>

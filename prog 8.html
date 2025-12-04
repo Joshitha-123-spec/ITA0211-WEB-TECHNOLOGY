@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Number Object Demo</title>
+</head>
+<body>
+    <h2>Number Object Examples</h2>
+    <p id="out"></p>
+
+    <script>
+        let n = 123.456;
+
+        let exp = n.toExponential(2);   // exponential value
+        let fixed = n.toFixed(2);       // 2 digits after decimal
+        let str = n.toString();         // number to string
+        let negInf = Number.NEGATIVE_INFINITY;
+
+        document.getElementById("out").innerHTML =
+            "Exponential: " + exp + "<br>" +
+            "Fixed (2 digits): " + fixed + "<br>" +
+            "To String: " + str + "<br>" +
+            "Negative Infinity: " + negInf;
+    </script>
+</body>
+</html>

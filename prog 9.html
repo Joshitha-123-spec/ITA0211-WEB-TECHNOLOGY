@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Email Validation</title>
+    <script>
+        function validateEmail() {
+            let email = document.getElementById("email").value;
+            let msg = "";
+
+            if (email.indexOf("@") > 0 && email.indexOf(".") > email.indexOf("@") + 1) {
+                msg = "Valid Email";
+            } else {
+                msg = "Invalid Email";
+            }
+            document.getElementById("res").innerHTML = msg;
+        }
+    </script>
+</head>
+<body>
+    <h2>Email Validation</h2>
+    Email: <input type="text" id="email">
+    <button onclick="validateEmail()">Check</button>
+    <p id="res"></p>
+</body>
+</html>
