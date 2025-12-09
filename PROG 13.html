@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Inline and Internal CSS Example</title>
+
+    <!-- Internal Style Sheet -->
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f0f8ff;
+        }
+
+        h1 {
+            color: darkblue;
+            text-align: center;
+        }
+
+        .intro {
+            color: green;
+            font-size: 18px;
+            padding: 10px;
+            border: 1px solid #333;
+            width: 60%;
+            margin: 10px auto;
+            background-color: #ffffff;
+        }
+
+        .footer-text {
+            text-align: center;
+            font-size: 14px;
+            color: #555;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- This uses INTERNAL CSS (h1 styled in <style> tag) -->
+    <h1>Inline and Internal CSS Demo</h1>
+
+    <!-- This paragraph uses INTERNAL CSS via .intro class -->
+    <p class="intro">
+        This paragraph is styled using an <strong>internal style sheet</strong>.
+    </p>
+
+    <!-- This paragraph uses INLINE CSS with style attribute -->
+    <p style="color: red; font-size: 20px; text-align: center; font-weight: bold;">
+        This paragraph is styled using <strong>inline CSS</strong>.
+    </p>
+
+    <!-- Combination: class from internal + extra inline style -->
+    <p class="intro" style="background-color: #ffebcd;">
+        This paragraph uses both internal CSS (class "intro") and an extra
+        <strong>inline background color</strong>.
+    </p>
+
+    <p class="footer-text">
+        Example of using inline and internal CSS in one HTML page.
+    </p>
+
+</body>
+</html>

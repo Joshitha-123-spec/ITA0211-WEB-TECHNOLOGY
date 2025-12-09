@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Picture Slider</title>
+<script>
+function changePic(pic){
+    document.getElementById("slide").src = pic;
+}
+</script>
+</head>
+<body>
+<h2>Picture Slider Using Radio Buttons</h2>
+
+<img id="slide" src="img1.jpg" width="300" height="200"><br><br>
+
+<input type="radio" name="r" checked onclick="changePic('img1.jpg')"> Image 1
+<input type="radio" name="r" onclick="changePic('img2.jpg')"> Image 2
+<input type="radio" name="r" onclick="changePic('img3.webp')"> Image 3
+
+</body>
+</html>
